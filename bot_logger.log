@@ -1,0 +1,28 @@
+2026-06-28 23:44:02,085 - _client.py - INFO - HTTP Request: POST https://api.telegram.org/bot8782846182:AAEix9x9lTwo_eH--xqxcLdVFFQtaXF6VZA/getMe "HTTP/1.1 200 OK"
+2026-06-28 23:44:02,120 - _client.py - INFO - HTTP Request: POST https://api.telegram.org/bot8782846182:AAEix9x9lTwo_eH--xqxcLdVFFQtaXF6VZA/deleteWebhook "HTTP/1.1 200 OK"
+2026-06-28 23:44:02,121 - _application.py - INFO - Application started
+2026-06-28 23:44:06,273 - _client.py - INFO - HTTP Request: POST https://api.telegram.org/bot8782846182:AAEix9x9lTwo_eH--xqxcLdVFFQtaXF6VZA/getUpdates "HTTP/1.1 409 Conflict"
+2026-06-28 23:44:06,275 - football.py - WARNING - Telegram polling conflict: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-06-28 23:44:11,877 - _client.py - INFO - HTTP Request: POST https://api.telegram.org/bot8782846182:AAEix9x9lTwo_eH--xqxcLdVFFQtaXF6VZA/getUpdates "HTTP/1.1 409 Conflict"
+2026-06-28 23:44:11,878 - football.py - WARNING - Telegram polling conflict: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-06-28 23:44:18,720 - _client.py - INFO - HTTP Request: POST https://api.telegram.org/bot8782846182:AAEix9x9lTwo_eH--xqxcLdVFFQtaXF6VZA/getUpdates "HTTP/1.1 409 Conflict"
+2026-06-28 23:44:18,753 - football.py - WARNING - Telegram polling conflict: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-06-28 23:44:24,471 - _client.py - INFO - HTTP Request: POST https://api.telegram.org/bot8782846182:AAEix9x9lTwo_eH--xqxcLdVFFQtaXF6VZA/getUpdates "HTTP/1.1 409 Conflict"
+2026-06-28 23:44:24,472 - football.py - WARNING - Telegram polling conflict: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-06-28 23:44:31,965 - _client.py - INFO - HTTP Request: POST https://api.telegram.org/bot8782846182:AAEix9x9lTwo_eH--xqxcLdVFFQtaXF6VZA/getUpdates "HTTP/1.1 409 Conflict"
+2026-06-28 23:44:31,966 - football.py - WARNING - Telegram polling conflict: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-06-28 23:44:41,215 - _client.py - INFO - HTTP Request: POST https://api.telegram.org/bot8782846182:AAEix9x9lTwo_eH--xqxcLdVFFQtaXF6VZA/getUpdates "HTTP/1.1 409 Conflict"
+2026-06-28 23:44:41,218 - football.py - WARNING - Telegram polling conflict: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-06-28 23:44:52,957 - _client.py - INFO - HTTP Request: POST https://api.telegram.org/bot8782846182:AAEix9x9lTwo_eH--xqxcLdVFFQtaXF6VZA/getUpdates "HTTP/1.1 409 Conflict"
+2026-06-28 23:44:52,958 - football.py - WARNING - Telegram polling conflict: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-06-28 23:45:08,579 - _client.py - INFO - HTTP Request: POST https://api.telegram.org/bot8782846182:AAEix9x9lTwo_eH--xqxcLdVFFQtaXF6VZA/getUpdates "HTTP/1.1 409 Conflict"
+2026-06-28 23:45:08,580 - football.py - WARNING - Telegram polling conflict: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+py - INFO - HTTP Request: POST https://api.telegram.org/bot8782846182:AAEix9x9lTwo_eH--xqxcLdVFFQtaXF6VZA/getUpdates "HTTP/1.1 409 Conflict"
+2026-06-28 23:44:37,160 - football.py - WARNING - Telegram polling conflict: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-06-28 23:44:48,207 - _client.py - INFO - HTTP Request: POST https://api.telegram.org/bot8782846182:AAEix9x9lTwo_eH--xqxcLdVFFQtaXF6VZA/getUpdates "HTTP/1.1 200 OK"
+2026-06-28 23:44:48,911 - _client.py - INFO - HTTP Request: POST https://api.telegram.org/bot8782846182:AAEix9x9lTwo_eH--xqxcLdVFFQtaXF6VZA/getUpdates "HTTP/1.1 409 Conflict"
+2026-06-28 23:44:48,912 - football.py - WARNING - Telegram polling conflict: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-06-28 23:44:59,956 - _client.py - INFO - HTTP Request: POST https://api.telegram.org/bot8782846182:AAEix9x9lTwo_eH--xqxcLdVFFQtaXF6VZA/getUpdates "HTTP/1.1 200 OK"
+2026-06-28 23:45:04,526 - _client.py - INFO - HTTP Request: POST https://api.telegram.org/bot8782846182:AAEix9x9lTwo_eH--xqxcLdVFFQtaXF6VZA/getUpdates "HTTP/1.1 409 Conflict"
+2026-06-28 23:45:04,526 - football.py - WARNING - Telegram polling conflict: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-06-28 23:45:15,579 - _client.py - INFO - HTTP Request: POST https://api.telegram.org/bot8782846182:AAEix9x9lTwo_eH--xqxcLdVFFQtaXF6VZA/getUpdates "HTTP/1.1 200 OK"
