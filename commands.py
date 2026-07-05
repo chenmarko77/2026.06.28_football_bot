@@ -30,4 +30,7 @@ BOT_FAVORITE_TEAMS = BotCommand(command="favorite_teams", description="Show favo
 FOOTBALLERS = Command("footballers")
 BOT_FOOTBALLERS = BotCommand(command="footballers", description="List of footballers")
 
-bot_commands = (BOT_COMMANDS_START,BOT_UPCOMING_MATCHES, BOT_STANDINGS, BOT_NEWS, BOT_FAVORITE_TEAMS, BOT_FOOTBALLERS)
+PLAYER_SEARCH = Command("search")
+BOT_PLAYER_SEARCH = BotCommand(command="search", description="Search for a player")
+
+bot_commands = (BOT_COMMANDS_START, BOT_UPCOMING_MATCHES, BOT_STANDINGS, BOT_NEWS, BOT_FAVORITE_TEAMS, BOT_FOOTBALLERS, BOT_PLAYER_SEARCH)

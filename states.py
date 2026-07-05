@@ -11,3 +11,8 @@ class FootballerStates(StatesGroup):
     club_state = State()
     position_state = State()
     number_state = State()
+
+
+class PlayerSearchStates(StatesGroup):
+    waiting_for_search_query = State()
+    viewing_results = State()

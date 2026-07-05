@@ -5,7 +5,18 @@ def create_menu_keyboard():
     keyboard = [
         ["⚽ Upcoming Matches", "📊 Standings"],
         ["📰 Football News", "❤️ Favorite Teams"],
-        ["👥 Footballers"]
+        ["➕ Add footballer", "❌ Delete footballer"],
+        ["⭐ Manage Favorites", "🔍 Search Player"]
+    ]
+    return ReplyKeyboardMarkup(keyboard, resize_keyboard=True)
+
+
+def create_favorites_management_keyboard():
+    """Create a keyboard for managing favorite teams and players."""
+    keyboard = [
+        ["➕ Add favorite team", "➕ Add favorite player"],
+        ["❌ Delete favorite team", "❌ Delete favorite player"],
+        ["🔙 Back to Menu"]
     ]
     return ReplyKeyboardMarkup(keyboard, resize_keyboard=True)
 
@@ -47,5 +58,28 @@ def confirm_keyboard(action: str, item_id: str):
             InlineKeyboardButton(text="✅ Yes", callback_data=f"confirm:{action}:{item_id}"),
             InlineKeyboardButton(text="❌ No", callback_data="cancel")
         ]
+    ]
+    return InlineKeyboardMarkup(keyboard)
+
+
+def player_info_keyboard(player_index: int, total_players: int):
+    """Create keyboard for player info navigation"""
+    keyboard = []
+    buttons = []
+    if player_index > 0:
+        buttons.append(InlineKeyboardButton(text="⟵ Previous", callback_data=f"player_prev:{player_index}"))
+    buttons.append(InlineKeyboardButton(text=f"{player_index + 1}/{total_players}", callback_data="noop"))
+    if player_index < total_players - 1:
+        buttons.append(InlineKeyboardButton(text="Next ⟶", callback_data=f"player_next:{player_index}"))
+    keyboard.append(buttons)
+    keyboard.append([InlineKeyboardButton(text="🔙 Back to Menu", callback_data="back_to_menu")])
+    return InlineKeyboardMarkup(keyboard)
+
+
+def search_again_keyboard():
+    """Create keyboard for search actions"""
+    keyboard = [
+        [InlineKeyboardButton(text="🔍 New Search", callback_data="new_search")],
+        [InlineKeyboardButton(text="🔙 Back to Menu", callback_data="back_to_menu")]
     ]
     return InlineKeyboardMarkup(keyboard)
